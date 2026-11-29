@@ -1,0 +1,30 @@
+PASS valid read and single take
+PASS empty file
+PASS size mismatch
+PASS integrity failure
+PASS missing file
+PASS capacity recovery
+PASS concurrent bounded admission
+PASS priority and FIFO
+PASS priority aging
+PASS queued cancellation
+PASS mid-read cancellation
+PASS ready cancellation
+PASS publication cancellation
+PASS generation fencing
+PASS ready invalidation
+PASS client generation semantics
+PASS lease backpressure
+PASS shutdown with held lease
+PASS shutdown wakes submitters/readers
+PASS bounded trace/history
+PASS cancel churn
+PASS catalog/config contracts
+PASS request contracts
+PASS ticket ownership
+PASS lease lifetime
+PASS mid-read truncation
+PASS oversized asset
+PASS untaken completion capacity
+PASS repeated shutdown
+29 invariant tests passed

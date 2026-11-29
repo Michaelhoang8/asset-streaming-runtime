@@ -1,0 +1,8 @@
+.runtime/
+build/
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.o
+*.obj

@@ -1,0 +1,24 @@
+{
+  "employer": "SkyBox Labs",
+  "title": "Intermediate Software Engineer (Networking/Core Systems) | Minecraft",
+  "url": "https://jobs.lever.co/skyboxlabs/293a4892-92bb-4351-a836-cfc902037c67",
+  "verified_on_utc": "2026-11-29",
+  "verification": "Live employer Lever page and application link were inspected in the browser during project selection.",
+  "location": "Burnaby, British Columbia; hybrid",
+  "eligibility": "Canadian residence and work eligibility required by the referenced posting; this does not imply Alberta-remote eligibility.",
+  "seniority": "3–5+ years; stretch technical reference, not a claim that a portfolio project substitutes for professional experience",
+  "matched_responsibilities": [
+    "Modern C++ core systems programming",
+    "Asynchronous filesystem operations and concurrency",
+    "Performance, resource management and runtime debugging",
+    "Cross-platform engineering and reproducible testing"
+  ],
+  "implemented_scope": "Independent C++20 byte-loading runtime, bounded reservations/admission, cancellation and generation fencing, integrity checks, trace inspection and measured local failure experiments.",
+  "not_claimed": [
+    "Employer or Minecraft code, affiliation or production experience",
+    "WebRTC or multiplayer networking",
+    "Console SDK access or hardware testing",
+    "Shipped-game experience",
+    "glTF rendering, GPU upload, decoding or a complete game engine"
+  ]
+}

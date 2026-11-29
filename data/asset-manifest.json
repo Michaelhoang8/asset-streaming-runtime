@@ -1,0 +1,119 @@
+{
+  "source_repository": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+  "source_commit": "e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea",
+  "retrieved_at_utc": "2026-11-29T03:39:37.894423+00:00",
+  "licence": "CC0-1.0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "attribution": "Microsoft,2017; BoomBox and WaterBottle model metadata in Khronos glTF-Sample-Assets",
+  "total_bytes": 19582771,
+  "assets": [
+    {
+      "id": "BoomBox/BoomBox.bin",
+      "path": "data/assets/BoomBox/BoomBox.bin",
+      "bytes": 207816,
+      "sha256": "f6c61a95af3e0e2462a9ac01d1e681706149452e0191930e0591a81d50b5b944",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/BoomBox/glTF/BoomBox.bin",
+      "origin": "khronos-cc0",
+      "model": "BoomBox"
+    },
+    {
+      "id": "BoomBox/BoomBox.gltf",
+      "path": "data/assets/BoomBox/BoomBox.gltf",
+      "bytes": 2702,
+      "sha256": "b1d2e0e56864c71a4b65fc560bfc1572b1eb32cfb9c8e86d06e6f9ace2803a43",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/BoomBox/glTF/BoomBox.gltf",
+      "origin": "khronos-cc0",
+      "model": "BoomBox"
+    },
+    {
+      "id": "BoomBox/BoomBox_baseColor.png",
+      "path": "data/assets/BoomBox/BoomBox_baseColor.png",
+      "bytes": 3285844,
+      "sha256": "099816a7afc5f6690494313ac8039806fd6d5b84179126a808b2678aaab3563a",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/BoomBox/glTF/BoomBox_baseColor.png",
+      "origin": "khronos-cc0",
+      "model": "BoomBox"
+    },
+    {
+      "id": "BoomBox/BoomBox_emissive.png",
+      "path": "data/assets/BoomBox/BoomBox_emissive.png",
+      "bytes": 132833,
+      "sha256": "e9970da7010591b73070151fe5039a158413499e38300d14106e367472c03b5b",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/BoomBox/glTF/BoomBox_emissive.png",
+      "origin": "khronos-cc0",
+      "model": "BoomBox"
+    },
+    {
+      "id": "BoomBox/BoomBox_normal.png",
+      "path": "data/assets/BoomBox/BoomBox_normal.png",
+      "bytes": 2514469,
+      "sha256": "c9a7904e7f25246ac47f86c337cfd4ec8e103fff83e07d3af472e5c620ec6f27",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/BoomBox/glTF/BoomBox_normal.png",
+      "origin": "khronos-cc0",
+      "model": "BoomBox"
+    },
+    {
+      "id": "BoomBox/BoomBox_occlusionRoughnessMetallic.png",
+      "path": "data/assets/BoomBox/BoomBox_occlusionRoughnessMetallic.png",
+      "bytes": 4471451,
+      "sha256": "496704a4836ff364dc4441f41651edb25178498926c859933e33df42d6361412",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/BoomBox/glTF/BoomBox_occlusionRoughnessMetallic.png",
+      "origin": "khronos-cc0",
+      "model": "BoomBox"
+    },
+    {
+      "id": "WaterBottle/WaterBottle.bin",
+      "path": "data/assets/WaterBottle/WaterBottle.bin",
+      "bytes": 149412,
+      "sha256": "e4921f2d0c0a03cf65286bd195f3688d4f99d7b6a58f25935e70d516d744156e",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/WaterBottle/glTF/WaterBottle.bin",
+      "origin": "khronos-cc0",
+      "model": "WaterBottle"
+    },
+    {
+      "id": "WaterBottle/WaterBottle.gltf",
+      "path": "data/assets/WaterBottle/WaterBottle.gltf",
+      "bytes": 2727,
+      "sha256": "0596f4e61dc781439d254fdfb5e3462daf1762c18715e3e3ac13001aa8f3f547",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/WaterBottle/glTF/WaterBottle.gltf",
+      "origin": "khronos-cc0",
+      "model": "WaterBottle"
+    },
+    {
+      "id": "WaterBottle/WaterBottle_baseColor.png",
+      "path": "data/assets/WaterBottle/WaterBottle_baseColor.png",
+      "bytes": 2165850,
+      "sha256": "62d0ad9b4e2c75e9bc7d67644a50d697563000ffa586d2e185ea38f5000e0a63",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/WaterBottle/glTF/WaterBottle_baseColor.png",
+      "origin": "khronos-cc0",
+      "model": "WaterBottle"
+    },
+    {
+      "id": "WaterBottle/WaterBottle_emissive.png",
+      "path": "data/assets/WaterBottle/WaterBottle_emissive.png",
+      "bytes": 59102,
+      "sha256": "e9b03ea395b0182917f876befda2d31639ce46058c832dd64e5ad02cde5bddb9",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/WaterBottle/glTF/WaterBottle_emissive.png",
+      "origin": "khronos-cc0",
+      "model": "WaterBottle"
+    },
+    {
+      "id": "WaterBottle/WaterBottle_normal.png",
+      "path": "data/assets/WaterBottle/WaterBottle_normal.png",
+      "bytes": 3012733,
+      "sha256": "284883ce27cc22351557616bad247ef88de4ad42c7a74b493205c92dbd23e536",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/WaterBottle/glTF/WaterBottle_normal.png",
+      "origin": "khronos-cc0",
+      "model": "WaterBottle"
+    },
+    {
+      "id": "WaterBottle/WaterBottle_occlusionRoughnessMetallic.png",
+      "path": "data/assets/WaterBottle/WaterBottle_occlusionRoughnessMetallic.png",
+      "bytes": 3577832,
+      "sha256": "10cc809d9762e8c671f1ae73618dd5fdd07792d2c6ec9c4691cdb991617c9369",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/WaterBottle/glTF/WaterBottle_occlusionRoughnessMetallic.png",
+      "origin": "khronos-cc0",
+      "model": "WaterBottle"
+    }
+  ]
+}

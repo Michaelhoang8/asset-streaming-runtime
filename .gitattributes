@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.json text eol=lf
+data/assets/** -text
+data/provenance/*.txt -text
+third_party/** -text
+*.png binary
+*.bin binary
+*.mp4 binary

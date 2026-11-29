@@ -1,0 +1,48 @@
+{
+  "media_origin": "Actual Playwright browser captures of the recorded C++ experiment inspector; no generated or composite screenshots",
+  "experiment_sha256": "d49ecda0ac34d83a3ada1f52018c723860ae818a1c8a83cd40ac4f3c3b7cfcff",
+  "screenshots": 7,
+  "recording_duration_seconds": 12.52,
+  "files": [
+    {
+      "path": "docs/media/bounded-trace.png",
+      "bytes": 121112,
+      "sha256": "5d7b9be0332a465da1863e8e0ce385695f06f9a711f0e84ce24f7c4e9d6b1cf9"
+    },
+    {
+      "path": "docs/media/generation-fence.png",
+      "bytes": 92403,
+      "sha256": "3772db564270b6f117f945c7a6e08c2165bc9de33c81c10f4ed154fdb2b512ef"
+    },
+    {
+      "path": "docs/media/inspector-walkthrough.mp4",
+      "bytes": 616722,
+      "sha256": "afcb25c1d0a5d6bbd1806cb102f1979a1067651a1d8281952a95f49815c8e3d8"
+    },
+    {
+      "path": "docs/media/lease-pressure.png",
+      "bytes": 92353,
+      "sha256": "3dd2b87ab1ae84279456a4c73ba944eef47195f462d7b0392369b71483ff57f0"
+    },
+    {
+      "path": "docs/media/mobile-timeline.png",
+      "bytes": 104882,
+      "sha256": "ba9e1b63e8a20bd8ccf30afda1a25639da18d5519d4180f5656865eb57e80bba"
+    },
+    {
+      "path": "docs/media/runtime-timeline.png",
+      "bytes": 157752,
+      "sha256": "f4ec27d3d00c0a364e84157fb32370ed248bb17956b77d89be03145118fd39e2"
+    },
+    {
+      "path": "docs/media/source-assets.png",
+      "bytes": 405846,
+      "sha256": "335bf11216ba7a5cb087193ff546d2a9b8cb019dbc4a5585dad434a21822fbe1"
+    },
+    {
+      "path": "docs/media/validation.png",
+      "bytes": 108580,
+      "sha256": "a4c3547fca56d165c6026ebefb5ce3abc416b75a857a2f0cae4bdaa4e6c3a316"
+    }
+  ]
+}

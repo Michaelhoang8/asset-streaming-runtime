@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111817" />
+    <title>Asset streaming runtime · Trace inspector</title>
+    <link rel="stylesheet" href="web/styles.css" />
+    <script type="module" src="web/inspector.js"></script>
+  </head>
+  <body>
+    <header class="app-header">
+      <a class="brand" href="./" aria-label="Asset streaming runtime home"
+        ><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span
+        ><span>Asset streaming <strong>runtime</strong></span></a
+      >
+      <nav aria-label="Inspector views">
+        <button data-view="timeline" class="active">Timeline</button>
+        <button data-view="assets">Source assets</button>
+        <button data-view="validation">Validation</button>
+      </nav>
+      <a class="data-link" href="evidence/experiment.json" download>JSON</a>
+    </header>
+    <main id="app" aria-live="polite">
+      <p class="loading">Reading recorded evidence…</p>
+    </main>
+    <footer>
+      <span>C++20 / local filesystem / SHA-256</span
+      ><span>Recorded execution · no live runtime connection</span>
+    </footer>
+  </body>
+</html>

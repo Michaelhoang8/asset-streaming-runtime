@@ -1,0 +1,77 @@
+name: Runtime correctness and inspector
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  linux-sanitizers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+      UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Configure C++20 with address and undefined-behavior checks
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DASSET_SANITIZERS=ON
+      - name: Build
+        run: cmake --build build --parallel 2
+      - name: Invariant and concurrency tests
+        run: ctest --test-dir build --output-on-failure
+      - name: Execute real disk reads and controlled failure cases
+        run: ./build/asset_lab experiment
+      - name: Independently verify asset bytes and the reservation ledger
+        run: python scripts/verify_evidence.py
+      - name: Reject tampered measurement records
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install -r requirements-browser.txt
+          python -m playwright install --with-deps chromium
+      - name: Exercise actual inspector controls and mobile layout
+        run: python scripts/capture_inspector.py --no-media
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: linux-sanitizer-evidence
+          path: |
+            evidence/experiment.json
+            evidence/verification.json
+            evidence/browser-checks.json
+            build/Testing/Temporary/LastTest.log
+
+  windows-msvc:
+    runs-on: windows-2022
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Configure MSVC C++20
+        run: cmake -S . -B build -A x64
+      - name: Build
+        run: cmake --build build --config Release --parallel 2
+      - name: Invariant and concurrency tests
+        run: ctest --test-dir build -C Release --output-on-failure
+      - name: Execute actual reads and controlled failures
+        run: ./build/Release/asset_lab.exe experiment
+      - name: Verify original bytes and trace accounting
+        run: python scripts/verify_evidence.py
+      - name: Reject tampered measurement records
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-msvc-evidence
+          path: |
+            evidence/experiment.json
+            evidence/verification.json
+            build/Testing/Temporary/LastTest.log

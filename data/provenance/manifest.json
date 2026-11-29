@@ -1,0 +1,12 @@
+[
+  {
+    "path": "data/provenance/BoomBox.README.txt",
+    "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/BoomBox/README.md",
+    "sha256": "4a0ba4006d903b85dea52788053399d835b22ebb3ab4b1e305ccee103d7b2271"
+  },
+  {
+    "path": "data/provenance/WaterBottle.README.txt",
+    "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/WaterBottle/README.md",
+    "sha256": "4ddb88bb6b835ab1b658041f1c5391b5b2128be65725d1ef84b1e434d818eb1c"
+  }
+]

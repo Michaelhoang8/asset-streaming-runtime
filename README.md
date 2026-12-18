@@ -78,12 +78,6 @@ CI is configured to run GCC with AddressSanitizer/UndefinedBehaviorSanitizer on 
 
 **Measurements are scoped.** The six real-asset runs use one and three workers, three repetitions each, in fixed order. OS caches were not flushed. Time includes hashing and completion draining, so the reported validated MiB/s is not raw disk bandwidth or an unbiased concurrency speedup result. The buffer cap covers payload reservations, not process RSS, allocator overhead or OS page cache. [Failure analysis and limits](docs/failure-analysis.md) explain the remaining boundaries.
 
-## Job alignment
-
-This project was scoped from the live [SkyBox Labs Intermediate Software Engineer (Networking/Core Systems) | Minecraft posting](https://jobs.lever.co/skyboxlabs/293a4892-92bb-4351-a836-cfc902037c67), verified on November 29, 2026. The Burnaby hybrid role asks for 3–5+ years and is a **stretch technical reference**. The project demonstrates the filesystem, concurrency and resource-management portion of that role; it does not establish professional experience or employer affiliation.
-
-[Job mapping and interview guide](docs/interview-guide.md) · [Recorded job source](docs/job-source.json) · [Architecture and ownership decisions](docs/architecture.md)
-
 ## Data and licences
 
 BoomBox and WaterBottle are Microsoft 2017 assets published as CC0 through [Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea). All 12 original files are pinned by source URL, size and SHA-256 in [the asset manifest](data/asset-manifest.json). Other Khronos models can have different licences; this repository includes only the two verified CC0 models. Generated failure fixtures are not presented as public source data.

@@ -7,4 +7,7 @@ data/provenance/*.txt -text
 third_party/** -text
 *.png binary
 *.bin binary
-*.mp4 binary
+*.webp binary
+*.woff2 binary
+stage/page/*OFL.txt -text -whitespace
+web/fonts/*OFL.txt -text -whitespace

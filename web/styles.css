@@ -1,16 +1,27 @@
+@font-face {
+  font-family: "Limelight";
+  src: url("fonts/Limelight.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mulish";
+  src: url("fonts/Mulish.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+}
 :root {
-  color-scheme: dark;
-  --bg: #111817;
-  --panel: #17201e;
-  --line: #2d3a35;
-  --muted: #9caea6;
-  --text: #e4ebe4;
-  --lime: #d5e99a;
-  --cyan: #8bcdbb;
-  --gold: #dfb780;
-  --red: #e99599;
-  --mono: Consolas, "SFMono-Regular", monospace;
-  --sans: Inter, "Segoe UI", sans-serif;
+  color-scheme: light;
+  --bg: #ffffff;
+  --panel: #ffffff;
+  --line: #fbe4e2;
+  --muted: #6b4a50;
+  --text: #2a0f16;
+  --lime: #1a6b62;
+  --cyan: #1a6b62;
+  --gold: #9a5a06;
+  --red: #a3122f;
+  --mono: Mulish, sans-serif;
+  --sans: Mulish, sans-serif;
 }
 * {
   box-sizing: border-box;
@@ -19,7 +30,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 14px/1.5 var(--sans);
+  font: 16.8px/1.5 var(--sans);
 }
 button,
 a,
@@ -65,8 +76,8 @@ a:hover {
   display: flex;
   gap: 15px;
   align-items: center;
-  letter-spacing: -0.3px;
-  font-size: 17px;
+  letter-spacing: 0;
+  font-size: 18.5px;
   white-space: nowrap;
 }
 .brand strong {
@@ -107,7 +118,7 @@ a:hover {
 }
 .data-link {
   margin-left: auto;
-  font: 12px var(--mono);
+  font: 15px var(--mono);
   color: var(--muted);
 }
 .data-link span {
@@ -123,9 +134,9 @@ a:hover {
   padding: 27px 13px;
 }
 .eyebrow {
-  font: 10px var(--mono);
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
+  font: 15px var(--mono);
+  text-transform: none;
+  letter-spacing: 0;
   color: var(--muted);
   margin: 0 0 12px;
 }
@@ -136,20 +147,20 @@ a:hover {
 .rail-heading strong {
   font-size: 24px;
   font-weight: 500;
-  letter-spacing: -1px;
+  letter-spacing: 0;
   display: block;
 }
 .rail-heading strong span {
-  font-size: 12px;
+  font-size: 15px;
   color: var(--muted);
   letter-spacing: 0;
   margin-left: 5px;
 }
 .rail-group {
   margin: 26px 12px 9px;
-  font: 10px var(--mono);
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
+  font: 15px var(--mono);
+  text-transform: none;
+  letter-spacing: 0;
   color: var(--muted);
 }
 .run-choice {
@@ -161,29 +172,29 @@ a:hover {
   padding: 10px 12px;
   border-radius: 4px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 15px;
   gap: 10px;
 }
 .run-choice small {
-  font: 10px var(--mono);
+  font: 15px var(--mono);
   white-space: nowrap;
-  color: #7d9589;
+  color: #6b4a50;
 }
 .mobile-run-prefix {
   display: none;
 }
 .run-choice.active {
-  background: #29362b;
+  background: #fbe4e2;
   color: var(--lime);
 }
 .run-choice.active small {
   color: var(--lime);
 }
 .run-choice:hover {
-  background: #202c26;
+  background: #ffffff;
 }
 .rail-note {
-  font-size: 11px;
+  font-size: 15px;
   color: var(--muted);
   margin: 32px 12px 0;
   line-height: 1.7;
@@ -202,7 +213,7 @@ a:hover {
 .run-heading h1 {
   font-size: 27px;
   font-weight: 500;
-  letter-spacing: -0.8px;
+  letter-spacing: 0;
   margin: 0 0 4px;
 }
 .run-heading .eyebrow {
@@ -210,7 +221,7 @@ a:hover {
   margin-bottom: 8px;
 }
 .subtitle {
-  font-size: 12px;
+  font-size: 15px;
   color: var(--muted);
   margin: 0;
 }
@@ -230,8 +241,8 @@ a:hover {
 .run-numbers span {
   display: block;
   color: var(--muted);
-  font-size: 10px;
-  letter-spacing: 0.5px;
+  font-size: 15px;
+  letter-spacing: 0;
   margin-top: 5px;
 }
 .timeline-layout {
@@ -251,14 +262,14 @@ a:hover {
 .play {
   width: 30px;
   height: 29px;
-  border: 1px solid #465647;
+  border: 1px solid #dcaaa9;
   border-radius: 3px;
   color: var(--lime);
-  font-size: 11px;
+  font-size: 15px;
   flex: none;
 }
 .time-label {
-  font: 11px var(--mono);
+  font: 15px var(--mono);
   min-width: 73px;
   color: var(--lime);
 }
@@ -269,7 +280,7 @@ a:hover {
   height: 3px;
 }
 .toolbar .recorded {
-  font: 10px var(--mono);
+  font: 15px var(--mono);
   color: var(--muted);
   white-space: nowrap;
 }
@@ -281,7 +292,7 @@ a:hover {
   display: grid;
   grid-template-columns: 177px 1fr;
   margin-bottom: 12px;
-  font: 10px var(--mono);
+  font: 15px var(--mono);
   color: var(--muted);
 }
 .axis-ticks {
@@ -289,8 +300,8 @@ a:hover {
   justify-content: space-between;
 }
 .axis-title {
-  letter-spacing: 1px;
-  font-size: 9px;
+  letter-spacing: 0;
+  font-size: 15px;
 }
 .job-row {
   display: grid;
@@ -304,10 +315,10 @@ a:hover {
 }
 .job-row:hover,
 .job-row.selected {
-  background: #26352c;
+  background: #fbe4e2;
 }
 .job-label {
-  font: 10px var(--mono);
+  font: 15px var(--mono);
   padding: 0 10px 0 8px;
   min-width: 0;
   display: flex;
@@ -315,8 +326,8 @@ a:hover {
   gap: 8px;
 }
 .job-label .ticket-no {
-  font-size: 9px;
-  color: #849987;
+  font-size: 15px;
+  color: #6b4a50;
   width: 15px;
   flex: none;
 }
@@ -327,8 +338,8 @@ a:hover {
 }
 .job-label .name small {
   display: block;
-  color: #8b9e93;
-  font: 9px var(--mono);
+  color: #6b4a50;
+  font: 15px var(--mono);
   margin-top: 2px;
 }
 .job-track {
@@ -346,7 +357,7 @@ a:hover {
   min-width: 2px;
 }
 .segment.queued {
-  background: #455448;
+  background: #dcaaa9;
   opacity: 0.6;
   height: 5px;
   top: 18px;
@@ -385,7 +396,7 @@ a:hover {
   top: 0;
   bottom: 0;
   width: 1px;
-  background: #e6edb8;
+  background: #9a5a06;
   opacity: 0.45;
   pointer-events: none;
 }
@@ -397,7 +408,7 @@ a:hover {
   gap: 17px;
   padding: 15px 22px 19px;
   border-bottom: 1px solid var(--line);
-  font: 9px var(--mono);
+  font: 15px var(--mono);
   color: var(--muted);
 }
 .legend span::before {
@@ -406,7 +417,7 @@ a:hover {
   width: 13px;
   height: 4px;
   margin-right: 6px;
-  background: #455448;
+  background: #dcaaa9;
   vertical-align: middle;
 }
 .legend .read::before {
@@ -433,12 +444,12 @@ a:hover {
   gap: 10px;
 }
 .section-title h2 {
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 500;
   margin: 0;
 }
 .section-title span {
-  font: 10px var(--mono);
+  font: 15px var(--mono);
   color: var(--muted);
 }
 .memory-plot {
@@ -449,32 +460,32 @@ a:hover {
 }
 .memory-plot text {
   fill: var(--muted);
-  font: 9px var(--mono);
+  font: 15px var(--mono);
 }
 .memory-note {
-  font-size: 10px;
+  font-size: 15px;
   color: var(--muted);
   margin: 8px 0 2px;
 }
 .inspector {
   border-left: 1px solid var(--line);
   padding: 23px 20px;
-  background: #151e1b;
+  background: #ffffff;
   min-width: 0;
 }
 .inspector h2 {
-  font: 12px var(--mono);
+  font: 15px var(--mono);
   word-break: break-all;
   line-height: 1.6;
   margin: 0 0 16px;
 }
 .status {
-  font: 9px var(--mono);
-  text-transform: uppercase;
-  letter-spacing: 1px;
+  font: 15px var(--mono);
+  text-transform: none;
+  letter-spacing: 0;
   color: var(--lime);
   display: inline-block;
-  border: 1px solid #506246;
+  border: 1px solid #dcaaa9;
   padding: 4px 7px;
   border-radius: 2px;
   margin-bottom: 20px;
@@ -483,14 +494,14 @@ a:hover {
 .status.cancelled,
 .status.stale {
   color: var(--red);
-  border-color: #74474b;
+  border-color: #dcaaa9;
 }
 .texture-preview {
   height: 165px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: repeating-conic-gradient(#1c2822 0% 25%, #17221d 0% 50%) 50% /
+  background: repeating-conic-gradient(#ffffff 0% 25%, #ffffff 0% 50%) 50% /
     16px 16px;
   border: 1px solid var(--line);
   margin-bottom: 8px;
@@ -503,11 +514,11 @@ a:hover {
 }
 .texture-preview .file-symbol {
   font: 42px var(--mono);
-  color: #718d77;
-  letter-spacing: -4px;
+  color: #dcaaa9;
+  letter-spacing: 0;
 }
 .preview-label {
-  font: 9px var(--mono);
+  font: 15px var(--mono);
   color: var(--muted);
   margin-bottom: 22px;
 }
@@ -515,7 +526,7 @@ a:hover {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 12px 10px;
-  font-size: 11px;
+  font-size: 15px;
   margin: 0 0 22px;
 }
 .details dt {
@@ -527,13 +538,13 @@ a:hover {
   text-align: right;
 }
 .hash {
-  font: 10px/1.8 var(--mono);
+  font: 15px/1.8 var(--mono);
   word-break: break-all;
   color: var(--muted);
   margin: 7px 0 21px;
 }
 .inspector-note {
-  font-size: 11px;
+  font-size: 15px;
   line-height: 1.8;
   color: var(--muted);
 }
@@ -543,14 +554,14 @@ a:hover {
 }
 .source-button {
   display: inline-block;
-  border-bottom: 1px solid #58705b;
-  font: 10px var(--mono);
+  border-bottom: 1px solid #dcaaa9;
+  font: 15px var(--mono);
   padding-bottom: 3px;
 }
 .reason {
   border-left: 2px solid var(--red);
   padding-left: 10px;
-  font-size: 11px;
+  font-size: 15px;
   color: var(--red);
   margin: 17px 0;
 }
@@ -562,7 +573,7 @@ a:hover {
   list-style: none;
   display: flex;
   justify-content: space-between;
-  font-size: 12px;
+  font-size: 15px;
 }
 .trace-log summary::after {
   content: "+";
@@ -575,7 +586,7 @@ a:hover {
   width: 100%;
   border-collapse: collapse;
   margin-top: 16px;
-  font: 10px var(--mono);
+  font: 15px var(--mono);
 }
 .trace-table th {
   text-align: left;
@@ -585,7 +596,7 @@ a:hover {
 }
 .trace-table td {
   padding: 7px 8px 7px 0;
-  border-top: 1px solid #243329;
+  border-top: 1px solid #fbe4e2;
 }
 .trace-table td:nth-child(2) {
   color: var(--cyan);
@@ -602,10 +613,10 @@ a:hover {
 }
 .partial-warning {
   padding: 13px 23px;
-  background: #352c20;
-  color: #e5be88;
-  border-bottom: 1px solid #594835;
-  font-size: 11px;
+  background: #fbe4e2;
+  color: #9a5a06;
+  border-bottom: 1px solid #dcaaa9;
+  font-size: 15px;
 }
 .page {
   padding: 31px 38px;
@@ -625,13 +636,13 @@ a:hover {
 .page-heading h1 {
   font-size: 30px;
   font-weight: 500;
-  letter-spacing: -1px;
+  letter-spacing: 0;
   margin: 0 0 7px;
 }
 .page-heading p {
   margin: 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 15px;
 }
 .page-heading .count {
   font: 24px var(--mono);
@@ -654,11 +665,11 @@ a:hover {
 }
 .segmented button {
   padding: 7px 15px;
-  font-size: 11px;
+  font-size: 15px;
   color: var(--muted);
 }
 .segmented button.active {
-  background: #2a382c;
+  background: #fbe4e2;
   color: var(--lime);
 }
 .source-toolbar input {
@@ -668,7 +679,7 @@ a:hover {
   color: var(--text);
   padding: 10px 14px;
   width: 240px;
-  font: 11px var(--mono);
+  font: 15px var(--mono);
 }
 .asset-gallery {
   display: grid;
@@ -682,7 +693,7 @@ a:hover {
 }
 .asset-image {
   height: 180px;
-  background: #202c25;
+  background: #ffffff;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -699,13 +710,13 @@ a:hover {
 }
 .asset-image .file-symbol {
   font: 32px var(--mono);
-  color: #829e86;
+  color: #6b4a50;
 }
 .asset-card-body {
   padding: 16px;
 }
 .asset-card h2 {
-  font: 11px var(--mono);
+  font: 15px var(--mono);
   overflow-wrap: anywhere;
   margin: 0 0 9px;
 }
@@ -713,23 +724,23 @@ a:hover {
   display: flex;
   justify-content: space-between;
   color: var(--muted);
-  font: 10px var(--mono);
+  font: 15px var(--mono);
   margin-bottom: 15px;
 }
 .asset-card a {
-  font: 10px var(--mono);
+  font: 15px var(--mono);
   color: var(--lime);
 }
 .asset-card details {
   color: var(--muted);
-  font: 10px/1.7 var(--mono);
+  font: 15px/1.7 var(--mono);
   margin-top: 12px;
 }
 .asset-card details p {
   word-break: break-all;
 }
 .source-caption {
-  font-size: 11px;
+  font-size: 15px;
   color: var(--muted);
   line-height: 1.8;
   margin-top: 25px;
@@ -747,13 +758,13 @@ a:hover {
   margin-bottom: 32px;
 }
 .validation-section h2 {
-  font-size: 15px;
+  font-size: 18px;
   font-weight: 500;
   margin: 0 0 17px;
 }
 .verification-banner {
-  border-top: 1px solid #61714d;
-  border-bottom: 1px solid #61714d;
+  border-top: 1px solid #dcaaa9;
+  border-bottom: 1px solid #dcaaa9;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -768,19 +779,19 @@ a:hover {
 }
 .verification-banner span {
   color: var(--muted);
-  font-size: 11px;
+  font-size: 15px;
 }
 .validation-table {
   border-collapse: collapse;
   width: 100%;
-  font: 11px var(--mono);
+  font: 15px var(--mono);
 }
 .validation-table th {
   text-align: left;
   font-weight: 400;
   color: var(--muted);
   padding: 11px 10px;
-  border-bottom: 1px solid #455641;
+  border-bottom: 1px solid #dcaaa9;
   white-space: nowrap;
 }
 .validation-table td {
@@ -798,22 +809,22 @@ a:hover {
   gap: 20px;
 }
 .check-row strong {
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 500;
 }
 .check-row small {
-  font-size: 10px;
+  font-size: 15px;
   display: block;
   color: var(--muted);
   margin-top: 6px;
 }
 .check-row span {
-  font: 10px var(--mono);
+  font: 15px var(--mono);
   color: var(--lime);
 }
 .boundary-list {
   padding-left: 18px;
-  font-size: 12px;
+  font-size: 15px;
   color: var(--muted);
   line-height: 1.8;
 }
@@ -821,7 +832,7 @@ a:hover {
   margin-bottom: 11px;
 }
 .environment {
-  background: #1b2821;
+  background: #ffffff;
   padding: 20px;
 }
 .environment .details {
@@ -829,13 +840,13 @@ a:hover {
 }
 .environment dd {
   max-width: 280px;
-  font-size: 10px;
+  font-size: 15px;
 }
 .links-row {
   display: flex;
   gap: 23px;
   margin-top: 23px;
-  font: 11px var(--mono);
+  font: 15px var(--mono);
   color: var(--lime);
 }
 .empty {
@@ -847,9 +858,9 @@ footer {
   display: flex;
   justify-content: space-between;
   gap: 20px;
-  color: #839688;
+  color: #6b4a50;
   padding: 12px 28px;
-  font: 9px var(--mono);
+  font: 15px var(--mono);
 }
 .loading {
   padding: 40px;
@@ -905,14 +916,14 @@ footer {
     gap: 15px;
   }
   .run-numbers strong {
-    font-size: 17px;
+    font-size: 18.5px;
   }
   .job-row,
   .timeline-axis {
     grid-template-columns: 137px minmax(0, 1fr);
   }
   .job-label {
-    font-size: 9px;
+    font-size: 15px;
     gap: 4px;
   }
   .timeline {
@@ -932,7 +943,7 @@ footer {
     padding: 0 22px;
   }
   .brand {
-    font-size: 15px;
+    font-size: 18px;
   }
   .app-header nav {
     gap: 20px;
@@ -1002,7 +1013,7 @@ footer {
     position: relative;
   }
   .brand {
-    font-size: 16px;
+    font-size: 18.5px;
     width: 100%;
     margin-bottom: 12px;
   }
@@ -1011,7 +1022,7 @@ footer {
     gap: 27px;
   }
   .app-header nav button {
-    font-size: 12px;
+    font-size: 15px;
   }
   .data-link {
     position: absolute;
@@ -1033,7 +1044,7 @@ footer {
     font-size: 20px;
   }
   .run-numbers span {
-    font-size: 9px;
+    font-size: 15px;
   }
   .timeline-layout {
     grid-template-columns: 1fr;
@@ -1099,10 +1110,10 @@ footer {
     display: none;
   }
   .job-label .name small {
-    font-size: 8px;
+    font-size: 15px;
   }
   .axis-ticks {
-    font-size: 8px;
+    font-size: 15px;
   }
   .timeline {
     padding: 18px 12px 10px;
@@ -1120,13 +1131,13 @@ footer {
     padding: 20px 15px 14px;
   }
   .section-title span {
-    font-size: 9px;
+    font-size: 15px;
   }
   .trace-log {
     padding: 18px 15px;
   }
   .trace-table {
-    font-size: 9px;
+    font-size: 15px;
   }
   .trace-table th,
   .trace-table td {
@@ -1143,10 +1154,10 @@ footer {
     font-size: 25px;
   }
   .page-heading .count {
-    font-size: 17px;
+    font-size: 18.5px;
   }
   .page-heading p {
-    font-size: 11px;
+    font-size: 15px;
   }
   .source-toolbar {
     display: block;
@@ -1169,20 +1180,20 @@ footer {
     padding: 12px;
   }
   .asset-card h2 {
-    font-size: 10px;
+    font-size: 15px;
   }
   .asset-card .metadata {
-    font-size: 9px;
+    font-size: 15px;
     gap: 8px;
   }
   .asset-card .metadata span:last-child {
     display: none;
   }
   .asset-card a {
-    font-size: 9px;
+    font-size: 15px;
   }
   .validation-table {
-    font-size: 9px;
+    font-size: 15px;
   }
   .validation-table th,
   .validation-table td {
@@ -1192,7 +1203,7 @@ footer {
     align-items: flex-start;
   }
   .verification-banner strong {
-    font-size: 18px;
+    font-size: 18.5px;
   }
   .verification-banner span {
     max-width: 160px;
@@ -1210,11 +1221,11 @@ footer {
   }
   .links-row {
     flex-wrap: wrap;
-    font-size: 10px;
+    font-size: 15px;
   }
   footer {
     padding: 13px 18px;
-    font-size: 8px;
+    font-size: 15px;
     flex-wrap: wrap;
     gap: 7px;
   }
@@ -1229,3 +1240,13 @@ footer {
     animation: none !important;
   }
 }
+
+.app-header { background: repeating-linear-gradient(90deg, #a3122f 0 26px, #7c0a22 44px 50px, #a3122f 72px); color: #fff; border-bottom: 8px solid #f6bf45; }
+.app-header .brand { font: 400 34px Limelight, serif; color: #f6bf45; }
+.app-header button, .app-header a.data-link { color: #fff; font-size: 17px; }
+.app-header button.active { color: #f6bf45; border-color: #f6bf45; }
+h1, h2 { font-family: Limelight, serif; font-weight: 400; letter-spacing: 0; }
+.play { background: #f6bf45; color: #2a0f16; }
+.app-header nav button { color: #fff !important; }
+.app-header nav button.active { color: #f6bf45 !important; box-shadow: inset 0 -4px #f6bf45; }
+.job-label small { font-size: 13px; }

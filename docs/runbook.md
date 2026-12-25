@@ -4,8 +4,6 @@
 
 From the repository root, run `python scripts/serve_inspector.py` and visit `http://127.0.0.1:8443`. The server binds loopback and serves only the inspector, public assets and evidence. Stop it with Ctrl+C. It does not expose build directories or provide mutation endpoints.
 
-The committed screenshots and MP4 show the actual local inspector using recorded C++ execution. They are not screenshots of a game or a live production service.
-
 ## Compile and execute
 
 See the root README for portable CMake and MSVC commands. The build uses only the standard library and two vendored MIT headers; no package manager or online service is needed.

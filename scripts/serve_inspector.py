@@ -17,7 +17,7 @@ class InspectorHandler(SimpleHTTPRequestHandler):
         if not path:
             path = "index.html"
         target = (ROOT / path).resolve()
-        allowed = path == "index.html" or path == "data/asset-manifest.json" or path.startswith(
+        allowed = path == "index.html" or path in ("data/asset-manifest.json", "stage/index.html") or path.startswith(
             ("web/", "evidence/", "data/assets/")
         )
         if not allowed or not target.is_relative_to(ROOT) or not target.is_file():

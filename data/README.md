@@ -25,3 +25,19 @@ The C++ library reads each file through the local filesystem. `.gltf` files rece
 | [PicoSHA2](https://github.com/okdshin/PicoSHA2/tree/161cb3fc4170fa7a3eca9e582cebd27cc4d1fe29) | `161cb3fc4170fa7a3eca9e582cebd27cc4d1fe29` | [MIT](../third_party/picosha2/LICENSE) |
 
 `third_party/manifest.json` records original download URLs and hashes for the headers and licence files. The independent verifier checks these bytes as well as the original assets. No third-party JavaScript, web fonts, analytics or CDN assets are required by the inspector.
+
+## Scenery for the show
+
+`stage/show.json` lists twelve more CC0 models from [Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2), each with the real size of its `.glb` file. The pictures in `stage/props/` were drawn from those files with Three.js.
+
+| Piece | Model | By |
+| --- | --- | --- |
+| Avocado, fish, boombox, corset, bottle | Avocado, BarramundiFish, BoomBox, Corset, WaterBottle | Microsoft |
+| Lantern | Lantern | sbtron |
+| Teacup | DiffuseTransmissionTeacup | Poly Haven, Eric Chadwick |
+| Flowers, chair | GlassVaseFlowers, SheenChair | Eric Chadwick |
+| Car | ToyCar | Guido Odendahl |
+| Monkey | IridescenceSuzanne | Mathias Kanzler |
+| Skull | ScatteringSkull | Vladimir Petkovic |
+
+The street, the walk and the two fonts' licences are in `stage/`.

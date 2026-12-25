@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The show must go on</title>
+<style>
+@font-face{font-family:Limelight;src:url(data:font/woff2;base64,@@SHOW@@)}
+@font-face{font-family:Mulish;font-weight:200 1000;src:url(data:font/woff2;base64,@@TEXT@@)}
+:root{--velvet:#a3122f;--fold:#7c0a22;--gold:#f6bf45;--deep:#4a0716;--ink:#2a0f16;--rose:#fbe4e2;--seen:#8a8f9c;--near:#e08a1e;--ahead:#1a7f74}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:500 18px/1.5 Mulish,sans-serif}
+.wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+h1,h2{font-family:Limelight,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(42px,7vw,92px);color:var(--gold);text-align:center}
+h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:12px}
+p{max-width:62ch;margin:0 0 14px}
+.house{background:repeating-linear-gradient(90deg,var(--velvet) 0 26px,var(--fold) 44px 50px,var(--velvet) 72px);color:#fff;padding:26px 0 34px}
+.house .lead{font-size:20px;text-align:center;margin:10px auto 22px;max-width:66ch}
+.frame{border:10px solid var(--gold);border-radius:14px 14px 0 0;background:var(--deep);position:relative}
+.frame::before{content:"";display:block;height:30px;background:radial-gradient(circle at 20px 0,var(--velvet) 0 25px,transparent 26px) 0 0/40px 30px repeat-x,var(--gold)}
+canvas{display:block;width:100%}
+.back{background:var(--deep);border:10px solid var(--gold);border-top:0;border-radius:0 0 14px 14px;padding:16px 20px 18px;display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:24px;align-items:center}
+.shelf{display:flex;height:64px;background:#2a040d;border-radius:6px;overflow:hidden}
+.shelf div{height:100%;border-right:2px solid var(--deep);display:flex;align-items:center;justify-content:center;background:#7c2437;overflow:hidden;min-width:0}
+.shelf img{max-height:52px;max-width:90%;object-fit:contain}
+.shelf .now{background:repeating-linear-gradient(45deg,#d99a2b 0 8px,#b97b14 8px 16px)}
+.back p{margin:8px 0 0;font-weight:700;font-size:16px}
+.bare{text-align:right;font-weight:700}
+.bare b{display:block;font:400 46px/1 Limelight,serif;color:var(--gold)}
+button{font:800 17px/1.2 Mulish,sans-serif;border:0;border-radius:8px;padding:13px 18px;cursor:pointer;background:var(--gold);color:var(--ink)}
+:focus-visible{outline:4px solid #fff;outline-offset:3px}
+main :focus-visible{outline-color:var(--ink)}
+.walk{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px;align-items:center}
+.walk .soft{background:#fff}
+main{padding:46px 0 0}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px 0}
+.plans button{background:#fff;border:4px solid var(--c);text-align:left;padding:18px 20px;display:block}
+.plans button[aria-pressed=true]{background:var(--c);color:#fff}
+.plans b{font:400 25px/1.1 Limelight,serif;display:block;margin-bottom:6px}
+.plans span{font-weight:600;font-size:16px;display:block;min-height:3em}
+.plans i{font:400 38px/1 Limelight,serif;display:block;margin-top:12px}
+.plans i small{font:700 15px Mulish,sans-serif;margin-left:8px}
+.knobs{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.knobs label{font-weight:800;display:block}
+.knobs input{width:100%;accent-color:var(--velvet);height:32px}
+.sheet{background:var(--rose);margin-top:46px;padding:52px 0}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:46px;align-items:center}
+.sheet svg{width:100%;overflow:visible}
+.sheet text{font:700 15px Mulish,sans-serif;fill:var(--ink)}
+.last{padding:52px 0}
+.last .two{align-items:start;grid-template-columns:1fr 1fr}
+summary{font-weight:800;font-size:20px;cursor:pointer}
+ul{padding-left:20px;margin:10px 0}li{margin:9px 0}
+@media(max-width:900px){
+.wrap{padding:0 14px}
+.back,.plans,.knobs,.two,.last .two{grid-template-columns:minmax(0,1fr)}
+.bare{text-align:left}.plans span{min-height:0}
+.shelf{height:48px}.frame,.back{border-width:6px}.frame{border-bottom:0}
+}
+</style>
+</head>
+<body>
+<section class="house"><div class="wrap">
+<h1>The show must go on</h1>
+<p class="lead">The actor walks. The scenery has to be there first. But the back room only holds a few pieces, and each one takes a moment to fetch. Every video game does this while you play.</p>
+<div class="frame"><canvas id="stage" width="1840" height="700" role="img"></canvas></div>
+<div class="back"><div><div class="shelf" id="shelf"></div><p id="hands"></p></div><div class="bare"><b id="bare">0.0 s</b>with something missing</div></div>
+<div class="walk"><button id="play">Play the show</button><button class="soft" data-pace="-80">◀◀ Run</button><button class="soft" data-pace="-40">◀ Walk</button><button class="soft" data-pace="40">Walk ▶</button><button class="soft" data-pace="80">Run ▶▶</button></div>
+</div></section>
+<main><div class="wrap">
+<h2>What should the stagehands fetch next?</h2>
+<p>The same show, the same back room, three ways of thinking. The number is how long the audience spent looking at a gap, out of <span id="long"></span>.</p>
+<div class="plans" id="plans"></div>
+<div class="knobs"><label><span id="roomText"></span><input id="room" type="range" min="40" max="100" step="5"></label><label><span id="speedText"></span><input id="speed" type="range" min="0" max="3" step="1"></label></div>
+</div>
+<section class="sheet"><div class="wrap two">
+<svg id="chart" viewBox="0 0 700 400" role="img"></svg>
+<div><h2>More room or more thought?</h2><p id="moral"></p>
+<p>Games also buy time by slowing you down. A heavy door, a long lift or a squeeze through a narrow gap can keep you busy while the next room loads.</p></div>
+</div></section>
+<section class="last"><div class="wrap two">
+<div><h2>The scenery is real</h2><p>Twelve 3D models from the Khronos Group’s public test set, at their real file sizes. The fish is 12.5 MB. The monkey is half of one. Together they’re <span id="total"></span>.</p>
+<p>Each piece turns up several times along the street, so one that’s kept can be used again.</p></div>
+<details open><summary>Good to know</summary><ul>
+<li>“Room” is memory and “fetching” is reading from disk.</li>
+<li>If something on stage is missing, whatever else is being carried gets dropped for it.</li>
+<li>Nothing on stage is ever sent back to make room.</li>
+<li>One thing is fetched at a time, at a steady speed. Real disks have a delay before each file, and games unpack files too.</li>
+<li>The same show runs in C++, and both have to agree to the byte.</li>
+</ul></details>
+</div></section>
+</main>
+<script type="application/json" id="show">@@DATA@@</script>
+<script type="application/json" id="props">@@PROPS@@</script>
+<script type="module">
+@@CODE@@
+</script>
+</body>
+</html>
